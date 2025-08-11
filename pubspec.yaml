@@ -65,8 +65,12 @@ flutter:
     - lib/assets/Vet_1.png
     - lib/assets/Vet_2.png
     - lib/assets/Vet_3.png
-   
-    
+    - lib/assets/canva2.png
+    - lib/assets/pet_boarding.png
+    - lib/assets/pet_sitting.png
+    - lib/assets/dog_walking.png
+    - lib/assets/pet_training.png
+    - lib/assets/app_logo.png
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

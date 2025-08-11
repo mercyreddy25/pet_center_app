@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
         backgroundColor: AppColors.greycolor,
         elevation: 0,
         title: const Text(
-          'Pet Services',
+          'Pet Care',
           style: TextStyle(color: Colors.white),
         ),
        
@@ -182,7 +182,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   petCenter.isOpen ? "Open" : "Closed",
                   style: const TextStyle(color: Colors.white),
                 ),
-                backgroundColor: petCenter.isOpen ? Colors.green : Colors.red,
+                backgroundColor: petCenter.isOpen ? Colors.green : AppColors.redPrimary,
                 padding: EdgeInsets.zero,
               )
             ],
