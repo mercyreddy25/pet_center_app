@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 
-class AppColors 
-{
-
+class AppColors {
+  //bottom navigation bar
   static Color greycolor = const Color.fromRGBO(68, 77, 84, 1);
-  
-  static Color backgroundPrimary = const Color.fromRGBO(250, 250, 250, 1.0); // #FAFAFA
-
+  static Color bluePrimary = const Color.fromRGBO(0, 79, 112, 1.0);
+  static Color blueSecondary = const Color.fromRGBO(21, 76, 101, 1.0);
+  static Color backgroundPrimary = const Color.fromRGBO(245, 249, 250, 1.0);
   static Color backgroundSecondary = const Color.fromRGBO(218, 239, 244, 1.0);
   static Color backgroundTertiory = const Color.fromRGBO(218, 239, 244, 1);
   static Color redSecondary = const Color.fromRGBO(252, 4, 57, 1.0);
@@ -22,3 +21,5 @@ class AppColors
   static const Color green = Color.fromRGBO(0, 153, 0, 1.0);
   static const Color darkBlueGrey = Color.fromRGBO(68, 77, 84, 1.0);
 }
+
+
